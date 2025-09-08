@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Zeenat — Digital Marketing & Data Analytics</title>
-  <meta name="description" content="Digital marketing and analytics portfolio of Zeenat: case studies, certifications, and contact." />
+  <meta name="description" content="Digital marketing and analytics portfolio of Zeenat: case studies, services, certifications, and contact." />
   <link rel="canonical" href="https://Zeenat101.github.io/" />
 
   <!-- Open Graph / Twitter -->
@@ -12,21 +12,33 @@
   <meta property="og:description" content="Marketing + data projects that drive decisions, not just clicks." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://Zeenat101.github.io/" />
-  <meta property="og:image" content="https://Zeenat101.github.io/assets/social-card.svg" />
+  <meta property="og:image" content="https://Zeenat101.github.io/assets/social-card.png" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <meta name="theme-color" content="#0ea5e9" />
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!-- Theme color (good) -->
+<meta name="theme-color" content="#0ea5e9">
+
+<!-- SVG favicon (primary) -->
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" sizes="any">
+
+<!-- PNG fallbacks (help tabs, old browsers, and shortcuts) -->
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
+
+  <!-- Styles -->
+  <link rel="preload" href="assets/site.css" as="style" />
   <link rel="stylesheet" href="assets/site.css">
+
+  <!-- Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Zeenat",
     "description": "Digital Marketing & Data Analytics",
-    "url": "https://<your-username>.github.io/",
+    "url": "https://Zeenat101.github.io/",
     "sameAs": [
-      "mailto:example@gmail.com",
       "https://www.linkedin.com/in/<your-handle>",
       "https://github.com/Zeenat101"
     ],
@@ -40,20 +52,21 @@
   <header>
     <div class="container">
       <nav aria-label="Primary" class="site-nav">
-        <a href="#hero" class="brand">
-          <span class="logo" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" role="img" aria-label="logo"><path d="M12 2l8 4v6c0 5-3 8-8 10C7 20 4 17 4 12V6l8-4z"/></svg>
-          </span>
+        <a href="#hero" class="brand" aria-label="Home">
+          <span class="z-mark" aria-hidden="true">Z</span>
           <span>
-            <strong id="ownerName">Zeenat</strong>
-            <span class="note">Digital Marketing • Data Analytics</span>
+          <strong id="ownerName">Zeenat</strong>
+          <span class="note">Digital Marketing • Data Analytics</span>
           </span>
         </a>
+
         <button class="nav-toggle" aria-controls="navlinks" aria-expanded="false">
           <span class="sr-only">Toggle navigation</span>☰
         </button>
+
         <div id="navlinks" class="navlinks">
           <a href="#work">Case Studies</a>
+          <!--<a href="#services">Services</a>-->
           <a href="#about">About</a>
           <a href="#certs">Certifications</a>
           <a href="#contact">Contact</a>
@@ -66,13 +79,18 @@
     <!-- HERO -->
     <section class="hero reveal" id="hero">
       <div>
-        <h1>I use data to drive smarter digital marketing decisions.</h1>
-        <p>Analytically driven graduate (BSc in Statistics, Mathematics & Physics) with certifications in Digital Marketing, Python, Data Analysis, Machine Learning, and Web Development. I turn raw data into actionable strategies that reduce costs and grow conversions.</p>
+        <h1 class="hero-title">
+          Hi, I’m <span class="name-gradient">Zeenat</span>.<br>
+          I turn data into measurable marketing results.
+        </h1>
+        <p>I’m a motivated self-learner with a growth mindset and a strong interest in combining technology, data, and creativity to deliver measurable results. I’m comfortable partnering with marketing and product teams to translate insights into action.</p>
+
         <div class="actions">
-          <a class="btn" href="#work">See My Work</a>
-          <a class="btn secondary" href="#certs">View Certifications</a>
+          <a class="btn secondary" href="assets/Zeenat-CV.pdf" download>Download CV</a>
+          <!--<a class="btn secondary" href="assets/Zeenat-Portfolio.pdf" download>Download Portfolio</a>-->
         </div>
       </div>
+
       <aside class="card">
         <h2 class="h2-compact">Quick facts</h2>
         <ul class="note facts">
@@ -83,41 +101,112 @@
       </aside>
     </section>
 
-    <!-- WORK / CASE STUDY -->
-    <section id="work" class="reveal">
-      <h2 class="section-title">Featured Case Study</h2>
-      <div class="grid">
-        <div class="col-8">
-          <article class="card project" aria-labelledby="proj1-title">
-            <div class="thumb" aria-hidden="true">
-              <svg width="64" height="64" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </div>
-            <h3 id="proj1-title">Marketing Campaign Analysis (TikTok vs Instagram)</h3>
-            <p>Built a hands-on ad performance analysis in Python (Colab) using sample marketing data. Compared platforms, identified funnel drop-offs, and recommended optimizations.</p>
-            <div class="kpis" aria-label="Key results">
-              <div class="card"><strong>$3.27</strong><div class="note">TikTok CPA (remarketing)</div></div>
-              <div class="card"><strong>$5.91</strong><div class="note">Instagram CPA</div></div>
-              <div class="card"><strong>~90%</strong><div class="note">Drop-off product → cart</div></div>
-              <div class="card"><strong>+13–14</strong><div class="note">Conversions / per $100 reallocated</div></div>
-            </div>
-            <ul class="note bullets">
-              <li>Recommended budget reallocation, above-the-fold CTA, social proof, and shipping/returns incentives.</li>
-              <li>Published full analysis with code on GitHub and shared insights on LinkedIn.</li>
-            </ul>
-            <div class="cta-row">
-              <a class="btn" href="https://github.com/Zeenat101/marketing-campaign-analysis" target="_blank" rel="noopener">View Code on GitHub</a>
-              <a class="btn secondary" href="#" aria-disabled="true">Live Demo (optional)</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-4">
+    <!-- Case aStudy -->
+
+<section id="work" class="reveal">
+  <h2 class="section-title">Featured Case Study</h2>
+
+  <article class="card project" aria-labelledby="proj1-title">
+    <h3 id="proj1-title">Marketing Campaign Analysis (TikTok vs Instagram)</h3>
+    <p>
+      Built a hands-on ad performance analysis in Python (Colab) using sample marketing data.
+      Compared platforms, diagnosed funnel drop-offs, and recommended optimizations.
+    </p>
+
+    <!-- Visual preview -->
+    <figure class="case-preview">
+    <!-- Mini gallery -->
+<div class="mini-gallery" aria-label="Additional visuals">
+  <a class="thumb" href="https://raw.githubusercontent.com/Zeenat101/marketing-campaign-analysis/main/outputs/figures/cpa_by_channel.png" target="_blank" rel="noopener noreferrer">
+    <img src="https://raw.githubusercontent.com/Zeenat101/marketing-campaign-analysis/main/outputs/figures/cpa_by_channel.png"
+         alt="CPA by channel bar chart" loading="lazy">
+    <span class="caption">CPA by Channel</span>
+  </a>
+
+  <a class="thumb" href="https://raw.githubusercontent.com/Zeenat101/marketing-campaign-analysis/main/outputs/figures/conversion_rate_by_channel.png" target="_blank" rel="noopener noreferrer">
+    <img src="https://raw.githubusercontent.com/Zeenat101/marketing-campaign-analysis/main/outputs/figures/conversion_rate_by_channel.png"
+         alt="Conversion rate by channel bar chart" loading="lazy">
+    <span class="caption">Conversion Rate by Channel</span>
+  </a>
+</div>
+    </figure>
+
+    <!-- KPI chips -->
+    <div class="kpis" aria-label="Key results">
+      <div class="chip"><strong>$3.27</strong><span class="note">TikTok CPA (remarketing)</span></div>
+      <div class="chip"><strong>$5.91</strong><span class="note">Instagram CPA</span></div>
+      <div class="chip"><strong>~90%</strong><span class="note">Drop-off product → cart</span></div>
+      <div class="chip wide"><strong>+13–14</strong><span class="note">Conversions / per $100 reallocated</span></div>
+    </div>
+
+    <ul class="note bullets">
+      <li>Recommended budget reallocation, above-the-fold CTA, social proof, and upfront shipping/returns.</li>
+      <li>Published full analysis with code on GitHub and a brief PDF for stakeholders.</li>
+    </ul>
+
+    <!-- CTAs -->
+    <div class="cta-row">
+      <!-- Directly opens your README, not just the repo root -->
+      <a class="btn secondary" href="https://github.com/Zeenat101/marketing-campaign-analysis"
+         target="_blank" rel="noopener noreferrer">View Code on GitHub</a>
+
+      <!-- PDF currently at repo root; update path if you move it later -->
+      <a class="btn secondary"
+         href="https://raw.githubusercontent.com/Zeenat101/marketing-campaign-analysis/main/insight-brief-campaign-performance.pdf"
+         target="_blank" rel="noopener noreferrer">Download Brief (PDF)</a>
+    </div>
+  </article>
+</section>
+
+
+        <!--<div class="col-4">
           <aside class="card">
-            <h3 class="h3-compact">Add more wins</h3>
-            <p class="note">Over time, add 2–3 case studies (A/B test, dashboard, campaign optimization). Keep the same format: challenge → approach → result.</p>
+            <h3 class="h3-compact">More Projects</h3>
+            <p class="note">Coming Soon...</p>
           </aside>
         </div>
       </div>
-    </section>
+    </section>-->
+
+        <!-- SERVICES (NEW) 
+    <section id="services" class="reveal">
+      <h2 class="section-title">Services</h2>
+      <div class="services">
+        <article class="svc card">
+          <div class="svc-icon" aria-hidden="true">📈</div>
+          <h3>Paid Ads Management</h3>
+          <p class="note">Full-funnel Google/YouTube/social campaigns with tracking, creative testing, and weekly optimization.</p>
+          <ul class="svc-list">
+            <li>Account & conversion setup</li>
+            <li>Keyword & audience research</li>
+            <li>Budget pacing & CPA targets</li>
+          </ul>
+        </article>
+
+        <article class="svc card">
+          <div class="svc-icon" aria-hidden="true">🔍</div>
+          <h3>Analytics & Attribution</h3>
+          <p class="note">Clean measurement that tells you what works—so you can scale it.</p>
+          <ul class="svc-list">
+            <li>GA4 events & funnels</li>
+            <li>UTM strategy & dashboards</li>
+            <li>A/B testing & lift analysis</li>
+          </ul>
+        </article>
+
+        <article class="svc card">
+          <div class="svc-icon" aria-hidden="true">🧠</div>
+          <h3>Insights & Strategy</h3>
+          <p class="note">Translate data into actions that reduce costs and grow conversions.</p>
+          <ul class="svc-list">
+            <li>Creative & landing page insights</li>
+            <li>Budget reallocation plans</li>
+            <li>Monthly performance reviews</li>
+          </ul>
+        </article>
+      </div>
+    </section>-->
+
 
     <!-- ABOUT -->
     <section id="about" class="reveal">
@@ -125,7 +214,7 @@
       <div class="grid">
         <div class="col-8">
           <div class="card">
-            <p>I’m a motivated self-learner with a growth mindset and a strong interest in combining technology, data, and creativity to deliver measurable results. I’m comfortable partnering with marketing and product teams to translate insights into action.</p>
+            <p>Equipped with a robust foundation in data analysis and problem-solving from my BSc in Physics, Mathematics, and Statistics, I have built a complementary skill set through certifications in Python, machine learning, and cloud computing. My recent completion of the Google Digital Marketing & E-commerce Professional Certificate has prepared me to apply this quantitative expertise to the dynamic world of digital marketing. I am an aspiring digital marketer with a passion for leveraging data to inform strategic decisions, and I am eager to apply my unique blend of analytical skills and marketing knowledge to create compelling, data-driven digital experiences.</p>
           </div>
         </div>
         <div class="col-4">
@@ -137,54 +226,43 @@
       </div>
     </section>
 
-    <!-- CERTIFICATIONS -->
-    <section id="certs" class="reveal">
-      <h2 class="section-title">Certifications</h2>
-      <div class="certs">
-        <figure class="card">
-          <img src="https://placehold.co/800x560/png?text=Google+Digital+Marketing+%26+E-commerce"
-               alt="Google Digital Marketing & E-commerce Professional Certificate (Aug 2025)"
-               loading="lazy" decoding="async" width="800" height="560">
-          <figcaption class="note">Google Digital Marketing & E-commerce — <strong>Aug 2025</strong></figcaption>
-        </figure>
-        <figure class="card">
-          <img src="https://placehold.co/800x560/png?text=IBM+Machine+Learning+with+Python"
-               alt="IBM Machine Learning with Python (Dec 2023)"
-               loading="lazy" decoding="async" width="800" height="560">
-          <figcaption class="note">IBM Machine Learning with Python — <strong>Dec 2023</strong></figcaption>
-        </figure>
-        <figure class="card">
-          <img src="https://placehold.co/800x560/png?text=IBM+Data+Analysis+with+Python"
-               alt="IBM Data Analysis with Python (Nov 2023)"
-               loading="lazy" decoding="async" width="800" height="560">
-          <figcaption class="note">IBM Data Analysis with Python — <strong>Nov 2023</strong></figcaption>
-        </figure>
-        <figure class="card">
-          <img src="https://placehold.co/800x560/png?text=IBM+Intro+to+Web+Dev"
-               alt="IBM Introduction to Web Development with HTML, CSS, JavaScript (Aug 2023)"
-               loading="lazy" decoding="async" width="800" height="560">
-          <figcaption class="note">IBM Intro to Web Dev (HTML, CSS, JS) — <strong>Aug 2023</strong></figcaption>
-        </figure>
-        <figure class="card">
-          <img src="https://placehold.co/800x560/png?text=Python+Programming+%E2%80%94+UoM"
-               alt="Python Programming, University of Moratuwa (Jul 2023)"
-               loading="lazy" decoding="async" width="800" height="560">
-          <figcaption class="note">Python Programming — University of Moratuwa — <strong>Jul 2023</strong></figcaption>
-        </figure>
-        <figure class="card">
-          <img src="https://placehold.co/800x560/png?text=IBM+Intro+to+Cloud+Computing"
-               alt="Introduction to Cloud Computing, IBM (Apr 2022)"
-               loading="lazy" decoding="async" width="800" height="560">
-          <figcaption class="note">IBM Introduction to Cloud Computing — <strong>Apr 2022</strong></figcaption>
-        </figure>
-        <figure class="card">
-          <img src="https://placehold.co/800x560/png?text=CIT%2FOffice+Automation"
-               alt="CIT/Office Automation (Apr 2016)"
-               loading="lazy" decoding="async" width="800" height="560">
-          <figcaption class="note">CIT/Office Automation — <strong>Apr 2016</strong></figcaption>
-        </figure>
-      </div>
-    </section>
+    
+<!-- CERTIFICATIONS -->
+<section id="certs" class="reveal">
+  <h2 class="section-title">Certifications</h2>
+  <div class="certs">
+    
+    <div class="card">
+      Google Digital Marketing & E-commerce 
+    </div>
+    
+    <div class="card">
+      IBM Machine Learning with Python 
+    </div>
+    
+    <div class="card">
+      IBM Data Analysis with Python 
+    </div>
+    
+    <div class="card">
+      IBM Intro to Web Dev (HTML, CSS, JS)
+    </div>
+    
+    <div class="card">
+      Python Programming — University of Moratuwa 
+    </div>
+    
+    <div class="card">
+      IBM Introduction to Cloud Computing 
+    </div>
+    
+    <div class="card">
+      CIT/Office Automation
+    </div>
+
+  </div>
+</section>
+
 
     <!-- SKILLS -->
     <section id="skills" class="reveal">
@@ -231,30 +309,26 @@
             </div>
 
             <div class="actions">
-              <button class="btn-primary" type="submit">Send message</button>
-              <a class="btn-ghost" href="mailto:example@gmail.com">Email Me</a>
+              <button class="btn secondary" type="submit">Send message</button>
               <span id="formNote" role="status" aria-live="polite"></span>
             </div>
           </form>
         </div>
-
-        <aside class="contact-card">
-          <h3 class="h3-compact">Elsewhere</h3>
-          <ul class="elsewhere">
-            <li><a href="mailto:example@gmail.com" aria-label="Email">example@gmail.com</a></li>
-            <li><a href="https://www.linkedin.com/in/<your-handle>" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a></li>
-            <li><a href="https://github.com/Zeenat101" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a></li>
-          </ul>
-        </aside>
       </div>
     </section>
   </main>
 
   <footer class="container">
-    <div class="grid">
-      <div class="col-6">© <span id="year"></span> Zeenat. Built with HTML, CSS, and JS.</div>
-      <div class="col-6 right"><a href="#hero">Back to top ↑</a></div>
-    </div>
+      
+  <aside class="social-links">
+    <a href="https://www.linkedin.com/in/zeenat-shareef-9379a5379/" target="_blank" aria-label="LinkedIn">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/Zeenat101" target="_blank" aria-label="GitHub">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" />
+    </a>
+  </aside>
+  <p>© 2025 Zeenat</p>
   </footer>
 
   <script src="assets/site.js" defer></script>

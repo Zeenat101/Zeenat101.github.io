@@ -1,11 +1,23 @@
-<!-- assets/favicon.svg -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<!-- assets/favicon.svg (transparent background, gradient Z) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Z">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <!-- Cyan -> Sky -> Violet gradient (matches your name gradient) -->
+    <linearGradient id="g" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#0ea5e9"></stop>
-      <stop offset="1" stop-color="#22d3ee"></stop>
+      <stop offset="0.5" stop-color="#60a5fa"></stop>
+      <stop offset="1" stop-color="#a78bfa"></stop>
     </linearGradient>
+
+    <!-- Soft glow so the Z stays crisp on light/dark tabs -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="0.8" result="b"></feGaussianBlur>
+      <feMerge>
+        <feMergeNode in="b"></feMergeNode>
+        <feMergeNode in="SourceGraphic"></feMergeNode>
+      </feMerge>
+    </filter>
   </defs>
-  <rect width="64" height="64" rx="14" fill="url(#g)"></rect>
-  <text x="50%" y="50%" dy=".32em" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="32" font-weight="700" fill="#fff">Z</text>
+
+  <!-- Stylized Z: top stroke -> diagonal -> bottom stroke -->
+  <path d="M12 16 H52 L12 48 H52" fill="none" stroke="url(#g)" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" shape-rendering="geometricPrecision"></path>
 </svg>
